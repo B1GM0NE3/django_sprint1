@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block content %}
+<ul>
+    <li>{{ post.location }}</li>
+    <li>{{ post.date }}</li>
+    <li>{{ post.category }}</li>
+</ul>
+<p>{{ post.text }}</p>
+{% endblock %}
